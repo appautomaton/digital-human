@@ -1,0 +1,51 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python caches/build artifacts
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local virtualenvs
+**/.venv/
+venv/
+env/
+
+# Python standalone runtimes and caches
+**/.python-builds/
+.cache/
+**/.cache/
+
+# Runtime folders (keep directory placeholders only)
+input/**
+!input/.gitkeep
+output/**
+!output/.gitkeep
+
+# Local tool downloads/binaries
+.tools/ffmpeg/
+.tools/zig/
+
+# Project-specific generated/model artifacts
+musetalk/models/
+musetalk/results/
+musetalk/exp_out/
+musetalk/debug/
+infinitetalk/weights/
+infinitetalk/save_audio/
+infinitetalk/output/
+qwen3-tts/Qwen3-TTS-*/
+qwen3-tts/output*.wav
+qwen3-tts/decode_output.wav
